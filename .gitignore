@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+run/
+dist/
+*.jar
+*.zip

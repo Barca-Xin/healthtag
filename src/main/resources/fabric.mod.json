@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "healthtag",
+  "version": "${version}",
+  "name": "Health Tag",
+  "description": "Show the current health of every living entity above its head.",
+  "authors": ["Lenovo"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lenovo.healthtag.HealthTagClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
